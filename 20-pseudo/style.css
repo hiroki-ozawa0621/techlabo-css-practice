@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* ===== コンテンツ全体 ===== */
+.container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== 見出し ===== */
+h1 {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #2c3e50;
+}
+
+h2 {
+  margin: 35px 0 20px;
+  color: #2c3e50;
+}
+
+/* ===== ボタン ===== */
+.btn {
+  display: block;
+  margin: 0 auto;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e74c3c;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ホバー時 */
+.btn:hover {
+  background-color: #2980b9;
+  color: white;
+}
+
+/* クリックしている間 */
+.btn:active {
+  background-color: #1c5980;
+}
+
+/* キーボードで選択したとき */
+.btn:focus-visible {
+  outline: 4px solid #f39c12;
+  outline-offset: 4px;
+}
+
+/* ===== 学習メモ ===== */
+.memo {
+  list-style: none;
+}
+
+/* リスト共通 */
+.memo li {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* 奇数番目 */
+.memo li:nth-child(odd) {
+  background-color: #eaf4fc;
+}
+
+/* 各項目の先頭にチェックマーク */
+.memo li::before {
+  content: "✓";
+  color: #27ae60;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* 最後の項目だけ下線を消す */
+.memo li:last-child {
+  border-bottom: none;
+}
+
+/* ===== 外部リンク ===== */
+a.external {
+  color: #3498db;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* リンクのホバー時 */
+a.external:hover {
+  color: #e74c3c;
+  text-decoration: underline;
+}
+
+/* リンクの後ろに矢印を追加 */
+a.external::after {
+  content: " ↗";
+  color: #3498db;
+}

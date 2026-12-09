@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+}
+
+.task-label {
+    margin: 30px 20px 15px;
+    font-size: 22px;
+    color: #333;
+}
+
+/* =================================
+   課題1：ヒーローセクション
+================================= */
+
+.hero {
+    /* 半透明のグラデーションと背景グラデーションを重ねる */
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.3)
+        ),
+        linear-gradient(
+            135deg,
+            #2980b9,
+            #6c5ce7,
+            #8e44ad
+        );
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-content button {
+    padding: 14px 35px;
+    border: none;
+    border-radius: 30px;
+    background-color: #fff;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* レスポンシブ対応 */
+@media screen and (max-width: 768px) {
+    .hero {
+        height: 350px;
+        padding: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+}
+
+/* =================================
+   課題2：装飾カード
+================================= */
+
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: #e8eef5;
+}
+
+.decorated-card {
+    width: 350px;
+    padding: 30px;
+
+    /* グラデーション背景 */
+    background: linear-gradient(
+        135deg,
+        rgba(52, 152, 219, 0.9),
+        rgba(142, 68, 173, 0.9)
+    );
+
+    /* 影 */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+    /* 角を丸くする */
+    border-radius: 20px;
+
+    /* 半透明効果 */
+    opacity: 0.95;
+
+    color: #fff;
+}
+
+.decorated-card h3 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.decorated-card p {
+    line-height: 1.8;
+}
+
+/* =================================
+   課題3：パターン背景
+================================= */
+
+.pattern-section {
+    margin: 20px;
+    padding: 80px 20px;
+
+    text-align: center;
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+
+    /* SVGパターンとグラデーションを重ねる */
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='3' fill='%23ffffff' fill-opacity='0.3'/%3E%3C/svg%3E"),
+        linear-gradient(
+            135deg,
+            #11998e,
+            #38ef7d
+        );
+
+    /* レイヤーごとに繰り返しを指定 */
+    background-repeat:
+        repeat,
+        no-repeat;
+
+    /* レイヤーごとにサイズを指定 */
+    background-size:
+        40px 40px,
+        cover;
+
+    border-radius: 15px;
+}

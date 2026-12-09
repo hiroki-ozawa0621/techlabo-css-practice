@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* ヘッダー */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.header-btn {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* サイドバー＋メイン */
+.layout {
+  display: flex;
+  min-height: 500px;
+}
+
+/* サイドバー */
+.sidebar {
+  flex: 0 0 240px;
+  padding: 20px;
+  background-color: #eeeeee;
+}
+
+.sidebar ul {
+  padding-left: 20px;
+}
+
+.sidebar li {
+  margin-bottom: 15px;
+}
+
+.sidebar a {
+  color: #333;
+  text-decoration: none;
+}
+
+/* メイン */
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* プランカード一覧 */
+.plans {
+  display: flex;
+  gap: 20px;
+}
+
+/* 各プランカード */
+.plan {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  padding: 20px;
+  background-color: #f2f2f2;
+  border-radius: 8px;
+}
+
+/* 真ん中のカード */
+.plan--featured {
+  flex-grow: 2;
+  background-color: #e3f2fd;
+  border: 2px solid #3498db;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2980b9;
+}
+
+/* フッター */
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 768px) {
+
+  /* サイドバーとメインを縦並びにする */
+  .layout {
+    flex-direction: column;
+  }
+
+  /* サイドバーの固定幅を解除 */
+  .sidebar {
+    flex: none;
+  }
+
+  /* メインの幅を確保 */
+  .main {
+    width: 100%;
+  }
+
+  /* プランカードを縦並びにする */
+  .plans {
+    flex-direction: column;
+  }
+
+  /* カードの幅を統一する */
+  .plan,
+  .plan--featured {
+    flex: none;
+    width: 100%;
+  }
+}

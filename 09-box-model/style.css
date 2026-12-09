@@ -1,0 +1,106 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+}
+
+.task-label {
+    margin: 30px 20px 15px;
+    font-size: 22px;
+}
+
+/* =================================
+   課題1：カードレイアウト
+================================= */
+
+.card-container {
+    background-color: #e8eef5;
+    padding: 30px;
+}
+
+.card {
+    width: 350px;
+    padding: 25px;
+    margin: 20px auto;
+
+    border: 2px solid #3498db;
+    border-radius: 12px;
+
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #2980b9;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+.card button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3498db;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* =================================
+   課題2：3カラムグリッド
+================================= */
+
+.grid-container {
+    display: flex;
+    width: 100%;
+    background-color: #e8eef5;
+}
+
+.grid-item {
+    width: 33.333%;
+    padding: 30px 15px;
+    border: 2px solid #2980b9;
+
+    background-color: #d6eaf8;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* =================================
+   課題3：マージンコラプス対策
+================================= */
+
+.margin-collapse-demo {
+    display: flex;
+    flex-direction: column;
+
+    padding: 20px;
+    background-color: #e8eef5;
+}
+
+.element {
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    color: #fff;
+}
+
+.element-1 {
+    margin-bottom: 30px;
+    background-color: #3498db;
+}
+
+.element-2 {
+    margin-top: 20px;
+    background-color: #e67e22;
+}

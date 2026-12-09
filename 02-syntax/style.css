@@ -1,0 +1,31 @@
+/* ページ全体のスタイル */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* ヘッダーのスタイル */
+#main-header {
+    background-color: #336699;
+    padding: 1rem;
+    color: #ffffff;
+}
+
+/* 記事タイトルのスタイル */
+.post h2 {
+    color: #336699;
+    font-size: 1.5rem;
+}
+
+/* 導入部分のスタイル */
+.intro {
+    font-weight: bold;
+    background-color: #ffff99;
+    padding: 1rem;
+}
+
+/* フッターのスタイル */
+footer {
+    text-align: center;
+    padding: 1rem;
+}

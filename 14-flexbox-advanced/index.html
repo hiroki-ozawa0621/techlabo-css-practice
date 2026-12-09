@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox応用練習</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">tech labo</div>
+    <a class="header-btn" href="#">ログイン</a>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>メニュー</h2>
+      <ul>
+        <li><a href="#">ダッシュボード</a></li>
+        <li><a href="#">コース一覧</a></li>
+        <li><a href="#">設定</a></li>
+      </ul>
+    </aside>
+
+    <main class="main">
+      <h1>料金プラン</h1>
+      <div class="plans">
+        <section class="plan">
+          <h3>フリー</h3>
+          <p class="price">0円</p>
+          <p>まずはお試しで使ってみたい方に。</p>
+        </section>
+        <section class="plan plan--featured">
+          <h3>スタンダード</h3>
+          <p class="price">980円/月</p>
+          <p>すべてのコースと練習問題が使えます。</p>
+        </section>
+        <section class="plan">
+          <h3>チーム</h3>
+          <p class="price">2,980円/月</p>
+          <p>5人までのチームで学習できます。</p>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>tech labo</p>
+  </footer>
+</body>
+</html>

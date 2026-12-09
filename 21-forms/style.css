@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== コンテンツ全体 ===== */
+.container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== 見出し ===== */
+h1 {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #2c3e50;
+}
+
+/* ===== フォーム全体 ===== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* ===== 各入力項目 ===== */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: none;
+}
+
+/* ===== ラベル ===== */
+.field label,
+.field legend {
+  font-weight: bold;
+}
+
+/* ===== 必須ラベル ===== */
+.required {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  background-color: #e74c3c;
+  color: white;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+/* ===== 入力欄の共通設定 ===== */
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+/* ===== input・textarea・select ===== */
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+}
+
+/* ===== 入力欄のフォーカス時 ===== */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.15);
+  outline: none;
+}
+
+/* ===== プレースホルダー ===== */
+input::placeholder,
+textarea::placeholder {
+  color: #888;
+}
+
+/* ===== ラジオ・チェックボックス ===== */
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #3498db;
+}
+
+/* ===== 選択項目 ===== */
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+}
+
+/* ===== エラー表示 ===== */
+.error {
+  border: 1px solid #e74c3c !important;
+  background-color: #fff5f5 !important;
+}
+
+/* エラーメッセージ */
+.error-message {
+  color: #e74c3c;
+  font-size: 13px;
+}
+
+/* ===== ボタン全体 ===== */
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* ===== 送信ボタン ===== */
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* ホバー時 */
+.btn:hover {
+  background-color: #2980b9;
+}
+
+/* ===== 下書き保存ボタン ===== */
+.btn-secondary {
+  background-color: #95a5a6;
+}
+
+/* 無効状態 */
+.btn:disabled {
+  background-color: #ccc;
+  color: #777;
+  cursor: not-allowed;
+  opacity: 0.6;
+}

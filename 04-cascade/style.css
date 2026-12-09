@@ -1,0 +1,21 @@
+/* ページ全体のスタイル */
+body {
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+/* classセレクタで指定し、他のセレクタへの影響を防ぐ*/
+.lead {
+    color: #e74c3c;
+}
+
+/* card内の文字色を緑にする */
+.card {
+    color: green;
+}
+
+/* 価格の文字サイズと太さ */
+.card .price {
+    font-size: 2em;
+    font-weight: bold;
+}

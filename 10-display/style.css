@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+}
+
+.task-label {
+    margin: 30px 20px 15px;
+    font-size: 22px;
+}
+
+/* =================================
+   課題1：ナビゲーションメニュー
+================================= */
+
+.navigation {
+    background-color: #2c3e50;
+}
+
+.navigation ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+.navigation li {
+    display: inline-block;
+}
+
+.navigation a {
+    display: block;
+    padding: 20px 30px;
+
+    color: #fff;
+    text-decoration: none;
+
+    transition: background-color 0.3s;
+}
+
+/* ホバー効果 */
+.navigation a:hover {
+    background-color: #3498db;
+}
+
+/* モバイル対応 */
+@media (max-width: 600px) {
+    .navigation li {
+        display: block;
+    }
+
+    .navigation a {
+        padding: 15px;
+        border-bottom: 1px solid #46596d;
+    }
+}
+
+/* =================================
+   課題2：カードグリッド
+================================= */
+
+.card-container {
+    padding: 20px;
+    text-align: center;
+
+    /* inline-block間の余計な隙間をなくす */
+    font-size: 0;
+}
+
+.card {
+    display: inline-block;
+    width: 30%;
+    max-width: 350px;
+    min-width: 220px;
+
+    vertical-align: top;
+
+    margin: 10px;
+    padding: 25px;
+
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    /* 親のfont-size: 0を元に戻す */
+    font-size: 16px;
+}
+
+.card-title {
+    margin-top: 0;
+    color: #2980b9;
+    font-size: 22px;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+/* =================================
+   課題3：タブシステム
+================================= */
+
+.tab-demo {
+    margin: 20px;
+    padding: 20px;
+
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+/* タブボタン */
+.tab-buttons {
+    display: flex;
+    gap: 5px;
+    border-bottom: 2px solid #3498db;
+}
+
+.tab-button {
+    padding: 12px 25px;
+
+    border: none;
+    background-color: #eee;
+
+    color: #333;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 選択中のタブ */
+.tab-button.active {
+    background-color: #3498db;
+    color: #fff;
+}
+
+/* タブの内容：初期状態は非表示 */
+.tab-content {
+    display: none;
+    padding: 25px 15px;
+}
+
+/* activeが付いた内容だけ表示 */
+.tab-content.active {
+    display: block;
+}
+
+.tab-content h3 {
+    margin-top: 0;
+    color: #2980b9;
+}
+
+/* モバイル対応 */
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 10px 0;
+    }
+
+    .tab-button {
+        flex: 1;
+        padding: 12px 10px;
+    }
+}

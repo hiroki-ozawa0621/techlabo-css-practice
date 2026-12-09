@@ -1,0 +1,23 @@
+/* ページ全体のスタイル */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* h1のスタイル */
+h1 {
+    color: #336699;
+    font-size: 2rem;
+}
+
+/* pのスタイル */
+p {
+    line-height: 1.8;
+}
+
+/* highlightクラスのスタイル */
+.highlight {
+    background-color: #ffff99;
+    padding: 1rem;
+    font-weight: bold;ZZZZZZZP
+}

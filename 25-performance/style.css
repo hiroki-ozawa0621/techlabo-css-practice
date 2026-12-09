@@ -1,0 +1,97 @@
+/*
+改善点：
+・複雑な子孫セレクタをクラス1つで指定し、保守性を向上
+・widthやmarginを変更せず、transformとopacityでカードを動かす
+・transitionの対象を明示して、不要なアニメーションを防ぐ
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f5f5f5;
+}
+
+/* ヘッダー */
+.header {
+  background-color: #333;
+  padding: 1rem;
+}
+
+/* ナビゲーション */
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-link {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.nav-link:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+/* リンク文字 */
+.link-text {
+  color: blue;
+}
+
+/* メインコンテンツ */
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.container h1 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* カード一覧 */
+.cards {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* カード */
+.card {
+  flex: 1;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, opacity 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* カード内のタイトル */
+.card-title {
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+
+/* カード内の文章 */
+.card-text {
+  font-size: 0.95rem;
+}
+
+/* カードのホバー */
+.card:hover {
+  transform: translateY(-10px);
+  opacity: 0.9;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}

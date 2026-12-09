@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tech laboカフェ | 公式サイト</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== ヘッダー ===== -->
+    <header>
+        <h1>
+            <img src="./images/cafe-logo.jpg" alt="tech laboカフェのロゴ">
+            tech laboカフェ
+        </h1>
+
+        <nav>
+            <ul>
+                <li><a href="#about">お店について</a></li>
+                <li><a href="#menu">メニュー</a></li>
+                <li><a href="#info">店舗情報</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== メインコンテンツ ===== -->
+    <main>
+
+        <!-- ===== お店について ===== -->
+        <section id="about">
+            <h2>お店について</h2>
+
+            <p>
+                tech laboカフェは、ゆっくりとくつろげる
+                おしゃれなカフェです。
+                <strong>こだわりのコーヒーと手作りスイーツ</strong>
+                を楽しみながら、落ち着いた時間を過ごせます。
+            </p>
+
+            <figure>
+                <img src="./images/cafe-inside.jpg" alt="落ち着いた雰囲気のカフェ店内">
+                <figcaption>
+                    ゆったりと過ごせるtech laboカフェの店内
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ===== メニュー ===== -->
+        <section id="menu">
+            <h2>メニュー</h2>
+            <table>
+                <caption>おすすめメニューと料金</caption>
+
+                <thead>
+                    <tr>
+                        <th>メニュー</th>
+                        <th>内容</th>
+                        <th>価格</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>ブレンドコーヒー</td>
+                        <td>香り豊かなオリジナルコーヒー</td>
+                        <td>450円</td>
+                    </tr>
+
+                    <tr>
+                        <td>カフェラテ</td>
+                        <td>ミルクたっぷりのカフェラテ</td>
+                        <td>500円</td>
+                    </tr>
+
+                    <tr>
+                        <td>パンケーキ</td>
+                        <td>ふわふわの手作りパンケーキ</td>
+                        <td>650円</td>
+                    </tr>
+
+                    <tr>
+                        <td>チーズケーキ</td>
+                        <td>濃厚な味わいのチーズケーキ</td>
+                        <td>550円</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ===== 店舗情報 ===== -->
+        <section id="info">
+            <h2>店舗情報</h2>
+
+            <dl>
+                <dt>店舗名</dt>
+                <dd>tech laboカフェ</dd>
+
+                <dt>住所</dt>
+                <dd>愛知県名古屋市○○1-2-3</dd>
+
+                <dt>営業時間</dt>
+                <dd>10:00～19:00</dd>
+
+                <dt>定休日</dt>
+                <dd>毎週水曜日</dd>
+            </dl>
+        </section>
+
+        <!-- ===== お問い合わせ ===== -->
+        <section id="contact">
+            <h2>お問い合わせ</h2>
+            <form action="/contact" method="post">
+               <p>
+                 <label for="name">お名前</label><br>
+                 <input type="text" id="name" name="name" required>
+              </p>
+
+               <p>
+                  <label for="email">メールアドレス</label><br>
+                  <input type="email" id="email" name="email" required>
+              </p>
+
+               <p>
+                  <label for="message">お問い合わせ内容</label><br>
+                  <textarea id="message" name="message" rows="5" required></textarea>
+              </p>
+
+                <button type="submit">送信する</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ===== フッター ===== -->
+    <footer>
+        <p>&copy; 2026 tech laboカフェ</p>
+        <small>※ 混雑状況により、お待ちいただく場合があります。</small>
+    </footer>
+
+</body>
+</html>

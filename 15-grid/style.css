@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+/* ページ全体 */
+.page {
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr auto;
+  gap: 20px;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+/* ヘッダー */
+.header {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  padding: 25px;
+  background-color: #333;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* 左サイドバー */
+.sidebar {
+  grid-column: 1;
+  grid-row: 2;
+  padding: 20px;
+  background-color: #e0e0e0;
+}
+
+.sidebar ul {
+  padding-left: 20px;
+}
+
+.sidebar li {
+  margin-bottom: 15px;
+}
+
+.sidebar a {
+  color: #333;
+  text-decoration: none;
+}
+
+/* メイン */
+.main {
+  grid-column: 2;
+  grid-row: 2;
+  padding: 20px;
+  background-color: white;
+}
+
+/* 記事一覧 */
+.articles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* 記事カード */
+.article {
+  padding: 30px 15px;
+  background-color: #dceeff;
+  border: 1px solid #b5d5f0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* 右側の広告枠 */
+.ad {
+  grid-column: 3;
+  grid-row: 2;
+  padding: 20px;
+  background-color: #fff0d9;
+  text-align: center;
+}
+
+/* フッター */
+.footer {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+  text-align: center;
+}

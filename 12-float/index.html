@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>floatとclearの基本 - 練習問題</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2 class="task-label">課題1: 記事レイアウト</h2>
+    <article class="blog-post">
+        <div class="article-image">画像</div>
+        <h2>記事タイトル</h2>
+        <p>記事の本文がここに入ります。画像の周りに文字が回り込むように設定してください。floatによって画像が左に浮き、その右側にテキストが自然に回り込みます。</p>
+        <p>複数の段落がある場合の動作も確認しましょう。画像の高さを超えるまでは、後続の段落もすべて回り込み対象になります。</p>
+        <div class="clear-section">
+            <h3>次のセクション</h3>
+            <p>ここは画像の回り込み効果を受けないようにしてください。clearプロパティにより、前のfloat要素の影響から解放されています。</p>
+        </div>
+    </article>
+
+    <h2 class="task-label">課題2: ヘッダーレイアウト</h2>
+    <header class="site-header">
+        <div class="logo">サイトロゴ</div>
+        <nav class="site-nav">
+            <a href="#">ホーム</a>
+            <a href="#">サービス</a>
+            <a href="#">会社概要</a>
+            <a href="#">お問い合わせ</a>
+        </nav>
+    </header>
+
+    <h2 class="task-label">課題3: モダン手法との比較（float / Flexbox / Grid）</h2>
+
+    <h3 class="compare-title">float版</h3>
+    <div class="layout layout-float">
+        <div class="main-area">メインエリア</div>
+        <div class="side-area">サイドエリア</div>
+    </div>
+
+    <h3 class="compare-title">Flexbox版</h3>
+    <div class="layout layout-flex">
+        <div class="main-area">メインエリア</div>
+        <div class="side-area">サイドエリア</div>
+    </div>
+
+    <h3 class="compare-title">CSS Grid版</h3>
+    <div class="layout layout-grid">
+        <div class="main-area">メインエリア</div>
+        <div class="side-area">サイドエリア</div>
+    </div>
+
+</body>
+</html>

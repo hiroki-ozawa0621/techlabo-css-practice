@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS変数練習</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>CSS変数でテーマ切り替え</h1>
+
+    <section class="theme theme-light">
+      <h2>ライトテーマ</h2>
+      <p>:root で定義した変数をそのまま使っています。</p>
+      <button class="btn">クリック</button>
+      <button class="btn btn--secondary">サブ</button>
+    </section>
+
+    <section class="theme theme-dark">
+      <h2>ダークテーマ</h2>
+      <p>.theme-dark の中で変数を上書きしています。</p>
+      <button class="btn">クリック</button>
+      <button class="btn btn--secondary">サブ</button>
+    </section>
+  </main>
+</body>
+</html>

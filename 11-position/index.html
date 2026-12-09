@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>positionプロパティで要素を配置する - 練習問題</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2 class="task-label">課題1: 固定ヘッダーとフッター</h2>
+    <div class="page-layout">
+        <header class="header">ヘッダー</header>
+        <main class="main">
+            <p>メインコンテンツ</p>
+            <p>スクロールしてもヘッダーとフッターは画面に固定されたままです。</p>
+            <div class="scroll-filler">スクロール確認用のダミー領域</div>
+            <div class="scroll-filler">スクロール確認用のダミー領域</div>
+            <div class="scroll-filler">スクロール確認用のダミー領域</div>
+        </main>
+        <footer class="footer">フッター</footer>
+    </div>
+
+    <h2 class="task-label">課題2: ツールチップシステム（4方向）</h2>
+    <div class="tooltip-demo">
+        <div class="tooltip-container">
+            <button class="tooltip-trigger">上に表示</button>
+            <span class="tooltip tooltip-top">上方向のツールチップ</span>
+        </div>
+        <div class="tooltip-container">
+            <button class="tooltip-trigger">右に表示</button>
+            <span class="tooltip tooltip-right">右方向のツールチップ</span>
+        </div>
+        <div class="tooltip-container">
+            <button class="tooltip-trigger">下に表示</button>
+            <span class="tooltip tooltip-bottom">下方向のツールチップ</span>
+        </div>
+        <div class="tooltip-container">
+            <button class="tooltip-trigger">左に表示</button>
+            <span class="tooltip tooltip-left">左方向のツールチップ</span>
+        </div>
+    </div>
+
+    <h2 class="task-label">課題3: スティッキーナビゲーション</h2>
+    <div class="sticky-demo-wrapper">
+        <nav class="sticky-nav">
+            <ul>
+                <li><a href="#">ホーム</a></li>
+                <li><a href="#">サービス</a></li>
+                <li><a href="#">会社概要</a></li>
+                <li><a href="#">お問い合わせ</a></li>
+            </ul>
+        </nav>
+        <div class="long-content">スクロールするとナビゲーションがここに固定されます</div>
+        <div class="long-content">コンテンツ2</div>
+        <div class="long-content">コンテンツ3</div>
+    </div>
+
+</body>
+</html>

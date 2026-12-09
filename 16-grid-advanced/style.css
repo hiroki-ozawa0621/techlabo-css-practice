@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+/* =====================
+   ページ全体
+===================== */
+.site {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    "header header header"
+    "hero hero hero"
+    "services works news"
+    "footer footer footer";
+  gap: 20px;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+/* =====================
+   ヘッダー
+===================== */
+.header {
+  grid-area: header;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* メニュー */
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+/* =====================
+   ヒーロー
+===================== */
+.hero {
+  grid-area: hero;
+  padding: 80px 30px;
+  background-color: #3498db;
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* =====================
+   サービス
+===================== */
+.services {
+  grid-area: services;
+  padding: 30px;
+  background-color: #e3f2fd;
+  min-height: 200px;
+}
+
+/* =====================
+   実績
+===================== */
+.works {
+  grid-area: works;
+  padding: 30px;
+  background-color: #e8f5e9;
+  min-height: 200px;
+}
+
+/* =====================
+   お知らせ
+===================== */
+.news {
+  grid-area: news;
+  padding: 30px;
+  background-color: #fff3e0;
+  min-height: 200px;
+}
+
+/* 3カラムの高さをそろえる */
+.services,
+.works,
+.news {
+  height: 100%;
+}
+
+/* =====================
+   フッター
+===================== */
+.footer {
+  grid-area: footer;
+  padding: 25px;
+  background-color: #333;
+  color: white;
+  text-align: center;
+}
+
+/* =====================
+   スマートフォン対応
+===================== */
+@media (max-width: 768px) {
+
+  .site {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "hero"
+      "services"
+      "works"
+      "news"
+      "footer";
+  }
+
+  /* ヘッダーメニューを折り返す */
+  .header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .menu {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>displayプロパティとインライン・ブロック要素 - 練習問題</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2 class="task-label">課題1: ナビゲーションメニュー</h2>
+    <nav class="navigation">
+        <ul>
+            <li><a href="#">ホーム</a></li>
+            <li><a href="#">サービス</a></li>
+            <li><a href="#">会社概要</a></li>
+            <li><a href="#">お問い合わせ</a></li>
+        </ul>
+    </nav>
+
+    <h2 class="task-label">課題2: カードグリッド（inline-block）</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3 class="card-title">カード1</h3>
+            <p>インラインブロックで横並びにしたカードです。</p>
+        </div>
+        <div class="card">
+            <h3 class="card-title">カード2</h3>
+            <p>vertical-align: top で上端を揃えています。</p>
+        </div>
+        <div class="card">
+            <h3 class="card-title">カード3</h3>
+            <p>親要素に font-size: 0 を指定し、余計な空白を除去しています。</p>
+        </div>
+    </div>
+
+    <h2 class="task-label">課題3: タブシステム</h2>
+    <div class="tab-demo">
+        <div class="tab-buttons">
+            <button class="tab-button active" data-tab="tab1">タブ1</button>
+            <button class="tab-button" data-tab="tab2">タブ2</button>
+            <button class="tab-button" data-tab="tab3">タブ3</button>
+        </div>
+
+        <div id="tab1" class="tab-content active">
+            <h3>タブ1の内容</h3>
+            <p>display: block で表示されているコンテンツです。</p>
+        </div>
+        <div id="tab2" class="tab-content">
+            <h3>タブ2の内容</h3>
+            <p>クリックすると active クラスが切り替わり、表示されます。</p>
+        </div>
+        <div id="tab3" class="tab-content">
+            <h3>タブ3の内容</h3>
+            <p>非表示のタブには display: none が適用されています。</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

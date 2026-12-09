@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>パフォーマンス練習</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="#" class="nav-link"><span class="link-text">ホーム</span></a></li>
+        <li><a href="#" class="nav-link"><span class="link-text">記事</span></a></li>
+        <li><a href="#" class="nav-link"><span class="link-text">練習問題</span></a></li>
+        <li><a href="#" class="nav-link"><span class="link-text">お問い合わせ</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>軽いCSSの書き方</h1>
+    <div class="cards">
+      <article class="card">
+        <h2 class="card-title">セレクタは浅く</h2>
+        <p class="card-text">クラス1つで狙えば、ブラウザの探索が最小で済みます。</p>
+      </article>
+      <article class="card">
+        <h2 class="card-title">動かすのは transform</h2>
+        <p class="card-text">width や margin を変えると再レイアウトが発生します。</p>
+      </article>
+      <article class="card">
+        <h2 class="card-title">transition は名指しで</h2>
+        <p class="card-text">all ではなく、変化させるプロパティだけを書きます。</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,142 @@
+/* =================================
+   課題1：基本的な色指定
+================================= */
+
+.color-samples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px;
+}
+
+.color-samples div {
+  padding: 30px;
+  color: #ffffff;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 150px;
+}
+
+/* 16進数カラー：青系 */
+.hex-color {
+  background-color: #3498db;
+}
+
+/* RGB値：赤系 */
+.rgb-color {
+  background-color: rgb(220, 50, 50);
+}
+
+/* HSL値：緑系 */
+.hsl-color {
+  background-color: hsl(140, 60%, 30%);
+}
+
+/* カラーネーム：紫系 */
+.named-color {
+  background-color: mediumpurple;
+}
+
+
+/* =================================
+   課題2：透明度の活用
+================================= */
+
+.modal-demo {
+  position: relative;
+  height: 300px;
+  margin: 20px;
+  background-color: #dcdcdc;
+}
+
+/* 背景のオーバーレイ */
+.modal-overlay {
+  position: absolute;
+  inset: 0;
+
+  background-color: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* モーダル本体 */
+.modal-box {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+  width: 80%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.modal-box h2 {
+  margin-bottom: 15px;
+  color: #333333;
+}
+
+.modal-box p {
+  margin-bottom: 20px;
+  color: #555555;
+}
+
+/* ボタン */
+.button {
+  background-color: #3498db;
+  color: #ffffff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+/* =================================
+   課題3：アクセシビリティ対応
+================================= */
+
+.status-list {
+  margin: 20px;
+}
+
+/* ステータス共通設定 */
+.status-list p {
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* 成功 */
+.status-success {
+  background-color: #e6f4ea;
+  color: #176b35;
+}
+
+.status-success::before {
+  content: "✓ ";
+}
+
+/* 警告 */
+.status-warning {
+  background-color: #fff3cd;
+  color: #664d03;
+}
+
+.status-warning::before {
+  content: "⚠ ";
+}
+
+/* エラー */
+.status-error {
+  background-color: #fce8e6;
+  color: #b3261e;
+}
+
+.status-error::before {
+  content: "✕ ";
+}

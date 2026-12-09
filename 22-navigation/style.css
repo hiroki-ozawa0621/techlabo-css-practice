@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  color: #333;
+  background-color: #f4f6f9;
+  line-height: 1.6;
+}
+
+/* ===== ナビゲーション ===== */
+.nav {
+  position: sticky;
+  top: 0;
+  background-color: #333;
+  z-index: 1000;
+}
+
+/* ===== メニューリスト ===== */
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+}
+
+/* ===== リンク ===== */
+.nav-list a {
+  display: block;
+  position: relative;
+  padding: 18px 25px;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+/* ===== ホバー時 ===== */
+.nav-list a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== アンダーライン ===== */
+.nav-list a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background-color: #3498db;
+  transition: width 0.3s ease;
+}
+
+/* ホバー時に下線を伸ばす */
+.nav-list a:hover::after {
+  width: 100%;
+}
+
+/* ===== 現在のページ ===== */
+.nav-list a.is-active::after {
+  width: 100%;
+}
+
+/* ===== メインコンテンツ ===== */
+.content {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.content h1 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.content p {
+  margin-bottom: 15px;
+}
+
+/* ===== スクロール用の余白 ===== */
+.spacer {
+  height: 1000px;
+}

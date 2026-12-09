@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* ヘッダー */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
+
+/* サイト名 */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* メニュー */
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+/* カード一覧 */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 各カード */
+.card {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 250px;
+  padding: 20px;
+  background-color: #f2f2f2;
+  border-radius: 8px;
+}

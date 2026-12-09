@@ -1,0 +1,31 @@
+/* グループ化セレクタ */
+h1, h2, h3 {
+    color: #2c3e50;
+}
+
+/* navの中にあるaだけを指定 */
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* .menuの直接の子liだけを横並びにする */
+.menu > li {
+    display: inline-block;
+}
+
+/* h2の直後にあるpだけを指定 */
+h2 + p {
+    font-size: 1.1rem;
+    color: #888888;
+}
+
+/* type="email"のinputだけを指定 */
+input[type="email"] {
+    border: 1px solid blue;
+}
+
+/* hrefがhttpsで始まるaの後ろに↗を付ける */
+a[href^="https"]::after {
+    content: " ↗";
+}

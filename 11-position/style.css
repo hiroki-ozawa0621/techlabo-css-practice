@@ -1,0 +1,202 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    color: #333;
+}
+
+/* ==============================
+   課題1：固定ヘッダーとフッター
+============================== */
+
+.task-label {
+    padding: 20px;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+/* ヘッダー */
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #3498db;
+    color: white;
+    text-align: center;
+    line-height: 60px;
+    z-index: 100;
+}
+
+/* メインコンテンツ */
+
+.main {
+    margin-top: 60px;
+    margin-bottom: 50px;
+    padding: 20px;
+    background-color: #ecf0f1;
+}
+
+/* スクロール確認用の領域 */
+
+.scroll-filler {
+    height: 300px;
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #d5e8f6;
+}
+
+/* フッター */
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    z-index: 100;
+}
+
+/* ==============================
+   課題2：ツールチップシステム
+============================== */
+
+.tooltip-demo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    padding: 100px 20px;
+    background-color: #f9f9f9;
+}
+
+/* ツールチップの基準位置 */
+
+.tooltip-container {
+    position: relative;
+}
+
+/* ボタン */
+
+.tooltip-trigger {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+/* ツールチップ本体 */
+
+.tooltip {
+    position: absolute;
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s;
+    z-index: 10;
+}
+
+/* 上方向 */
+
+.tooltip-top {
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 10px;
+}
+
+/* 右方向 */
+
+.tooltip-right {
+    top: 50%;
+    left: 100%;
+    transform: translateY(-50%);
+    margin-left: 10px;
+}
+
+/* 下方向 */
+
+.tooltip-bottom {
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 10px;
+}
+
+/* 左方向 */
+
+.tooltip-left {
+    top: 50%;
+    right: 100%;
+    transform: translateY(-50%);
+    margin-right: 10px;
+}
+
+/* ホバー時に表示 */
+
+.tooltip-container:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ==============================
+   課題3：スティッキーナビゲーション
+============================== */
+
+.sticky-demo-wrapper {
+    background-color: #ecf0f1;
+}
+
+/* ナビゲーション */
+
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    background-color: #2c3e50;
+    z-index: 50;
+}
+
+/* ナビゲーションリスト */
+
+.sticky-nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 20px;
+    list-style: none;
+}
+
+/* リンク */
+
+.sticky-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.sticky-nav a:hover {
+    color: #f1c40f;
+}
+
+/* 長いコンテンツ */
+
+.long-content {
+    height: 400px;
+    padding: 30px;
+    border-bottom: 1px solid #ccc;
+    background-color: #ecf0f1;
+}
